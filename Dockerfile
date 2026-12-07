@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM gradle:9.9.2-jdk17 AS builder
+FROM --platform=$BUILDPLATFORM gradle:9.9.3-jdk17 AS builder
 WORKDIR /opt/app
 COPY gradle/libs.versions.toml gradle/
 COPY settings.gradle.kts .
